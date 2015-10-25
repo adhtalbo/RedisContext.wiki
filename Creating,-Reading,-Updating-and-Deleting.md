@@ -70,7 +70,7 @@ The second method is to pass a starting Id, a Limit and an Offset. If the Id is 
 var entities = context.BasicEntity.Fetch("SomeIdHere", 10, 10);
 ```
 
-The final way is to pass a minimum and maximum Ids. All Ids between and including (inclusive) these will be returned.
+The final way is to pass a minimum and maximum Ids. All Entities with Ids between these Ids (and including these Is) will be returned.
 
 ```c#
 var entities = context.BasicEntity.Fetch("A_SomeStartingId", "Z_SomeEndingId");

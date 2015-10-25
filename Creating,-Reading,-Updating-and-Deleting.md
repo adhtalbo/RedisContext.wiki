@@ -58,7 +58,7 @@ To fetch an entity you can pass an Id to the Fetch method.
 var entity = context.BasicEntity.Fetch("SomeIdHere");
 ```
 
-You can also fetch items in batch in multiple ways. The first method is to simply pass an array of Ids
+You can also fetcha batch of items in multiple ways. The first method is to simply pass an array of Ids
 
 ```c#
 var entities = context.BasicEntity.Fetch(new string[]{"OneId", "AnotherId"});

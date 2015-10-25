@@ -5,3 +5,15 @@ To create a mock RedisContext you call RedisContextMock\<T\>.Create
 ```c#
 var mockContext = RedisContextMock<ExampleContext>.Create();
 ```
+
+## Testing migrations
+
+You can also test migrations using the mock RedisContext. This is done by calling RedisSetMock<T>.MigrateFrom<TF>
+
+```c#
+var oldEntity = new BasicEntityOld(){
+    // Some values here
+};
+var newEntity = RedisSetMock<BasicEntity>.MigrateFrom<BasicEntityOld>()
+//Assert migration methods have called correctly here
+```

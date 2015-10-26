@@ -86,7 +86,7 @@ entity.SomeValue = "New Value";
 var success = context.BasicEntity.Update(entity);
 ```
 
-This method uses optimistic concurrency in order to stop collisions. The way this works is each entity has an Etag property. If this Etag property differs from the one in the database then the entity has already been changed by another process and the update will not occur. If you do not care if the entity has been changed then InsertOrReplace can be used to simply replace the entity in the database.
+This method uses optimistic concurrency in order to stop collisions. The way this works is each entity has an Etag property. If this Etag property differs from the one in the database then the entity has already been changed by another process and the update will not occur. If you do not care if the entity has been changed then InsertOrReplace (which will also insert if needed) or Replace (which will not insert new entities) can be used to simply replace the entity in the database.
 
 ```c#
 // Increment int value using optimistic concurrency (10 attempts)

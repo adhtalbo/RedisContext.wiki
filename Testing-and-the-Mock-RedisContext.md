@@ -14,6 +14,6 @@ You can also test migrations using the mock RedisContext. This is done by callin
 var oldEntity = new BasicEntityOld(){
     // Some values here
 };
-var newEntity = RedisSetMock<BasicEntity>.MigrateFrom<BasicEntityOld>()
+var newEntity = RedisSetMock<BasicEntity>.MigrateFrom<BasicEntityOld>(oldEntity)
 //Assert migration methods have called correctly here
 ```
